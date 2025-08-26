@@ -1,0 +1,13 @@
+-classpath '/home/unrealfff/Desktop/prog/laba6/client/build/classes/java/main:/home/unrealfff/Desktop/prog/laba6/client/build/resources/main:/home/unrealfff/Desktop/prog/laba6/general/build/libs/general-1.0-SNAPSHOT.jar'
+-d '/home/unrealfff/Desktop/prog/laba6/client/build/docs/javadoc'
+-doctitle 'client 1.0-SNAPSHOT API'
+-notimestamp 
+-quiet 
+-windowtitle 'client 1.0-SNAPSHOT API'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/managers/NetworkManager.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/commands/Exit.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/commands/ExecuteScript.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/commands/History.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/commands/Help.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/utility/Runner.java'
+'/home/unrealfff/Desktop/prog/laba6/client/src/main/java/org/Client.java'

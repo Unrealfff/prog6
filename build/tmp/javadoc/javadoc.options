@@ -1,0 +1,7 @@
+-classpath '/home/unrealfff/Desktop/prog/laba6/build/classes/java/main:/home/unrealfff/Desktop/prog/laba6/build/resources/main'
+-d '/home/unrealfff/Desktop/prog/laba6/build/docs/javadoc'
+-doctitle 'laba6 1.0-SNAPSHOT API'
+-notimestamp 
+-quiet 
+-windowtitle 'laba6 1.0-SNAPSHOT API'
+'/home/unrealfff/Desktop/prog/laba6/src/main/java/org/unrealfff/Main.java'
